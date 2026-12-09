@@ -1,3 +1,16 @@
+# BookBot — Telegram book-posting bot
+
+**English summary.** A Telegram bot for a book-sales channel. The seller sends a photo of a book; the bot reads the text on it with OCR, shows a formatted post for review, and publishes it to the channel with one tap. Books that stay unsold are automatically re-posted after a set number of days (the old post is deleted and a new one sent), and admins can re-post everything from a given date.
+
+- Python, async Telegram bot, SQLite locally and PostgreSQL on Railway
+- OCR on book photos, fixed post template, admin commands (`/repost_now dd.mm.yyyy`, `/addadmin`, `/status`)
+- Handles Telegram rate limits with exponential backoff, skips posts that were deleted from the channel
+- Deploys to Railway (`Procfile`, `railway.json`); configuration through environment variables (see `env.example`)
+
+The rest of this README (setup, commands, post format) is in Uzbek.
+
+---
+
 # 📚 BookBot - Telegram Kitob Boti
 
 Bu bot orqali siz kitob rasmlarini yuborib, ularni avtomatik ravishda Telegram kanaliga joylashtirishingiz mumkin. Bot OCR texnologiyasi yordamida rasmda yozilgan matnlarni o'qiydi va belgilangan formatda kanalga joylashtiradi.
